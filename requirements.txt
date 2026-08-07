@@ -1,5 +1,11 @@
+gradio==4.19.0
 torch
+transformers
+peft
 sentence-transformers
+scikit-learn
 pandas
 numpy
-gradio
+sentencepiece
+protobuf
+joblib
