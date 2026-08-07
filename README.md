@@ -1,14 +1,3 @@
----
-title: Smart MCQ Solver AI
-colorFrom: blue
-colorTo: indigo
-sdk: gradio
-sdk_version: 4.19.0
-app_file: app.py
-pinned: false
-license: mit
----
-
 # Smart MCQ Solver AI
 
 An AI system capable of solving complex multiple choice questions and ranking the top-3 most likely correct answers using deep learning and transformer models.
@@ -22,3 +11,13 @@ An AI system capable of solving complex multiple choice questions and ranking th
 - Interactive Gradio interface for prompt and 5-option inputs.
 - Ranked Top-3 Predictions (🥇 Rank 1, 🥈 Rank 2, 🥉 Rank 3) with percentage confidence scores.
 - Complete probability distribution breakdown table.
+---
+title: Smart MCQ Solver AI
+colorFrom: blue
+colorTo: indigo
+sdk: gradio
+sdk_version: 4.19.0
+app_file: app.py
+pinned: false
+license: mit
+---
